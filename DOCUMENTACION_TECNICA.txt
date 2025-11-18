@@ -1,0 +1,67 @@
+Documentación del sitio DENAH
+
+1) Estructura del sitio (árbol de directorios)
+
+dea - naomi/
+  index.html                  <- página principal
+  style.css                   <- estilos del sitio
+  readme.txt                  <- licencia/créditos del template
+  DOCUMENTACION_TECNICA.txt   <- este documento
+  css/
+    normalize.css
+    swiper-bundle.min.css
+    vendor.css
+  js/
+    jquery.min.js
+    plugins.js               <- librerías agrupadas (Jarallax, AOS, Colorbox, anime, hc-sticky, easing)
+    SmoothScroll.js          <- scroll suave (mouse/teclado)
+    modernizr.js             <- detección de features (HTML5/CSS3)
+    script.min.js            <- inicialización de sliders/efectos
+  images/
+    (logos, banners, productos, íconos, etc.)
+
+2) Tecnologías utilizadas
+- HTML5 + CSS3 (plantilla responsive)
+- Bootstrap 5 (CDN) para grillas y componentes
+- Swiper 9 (CDN) para carruseles
+- jQuery (local) como dependencia para plugins
+- AOS (en plugins.js) para animaciones al hacer scroll
+- Jarallax (en plugins.js) para parallax
+- Colorbox (en plugins.js) para lightbox/iframes
+- anime.js y hc-sticky (en plugins.js) para animaciones y sticky
+- SmoothScroll.js para suavizar scroll en navegadores compatibles
+- Modernizr 2.6.2 para detección de capacidades
+
+3) Funcionamiento (front-end)
+- Preloader: capa que se oculta en window.load.
+- Navbar: cambia estilo al hacer scroll (añade .bg-black si scroll > 200).
+- Popup de búsqueda: se abre/cierra desde el icono de búsqueda; admite cierre con ESC o clic fuera.
+- Carrito offcanvas: panel lateral demo con productos de ejemplo (sin lógica real).
+- Carruseles (Swiper):
+  - Principal (.main-swiper): slides con imágenes y texto.
+  - Productos (.product-carousel): carrusel por secciones con breakpoints (2/3/4 columnas).
+  - Testimonios (.testimonial-swiper): efecto coverflow con paginación.
+  - Thumbs + grande: sincronización de miniaturas y slider principal de producto (si se usa la plantilla de producto).
+- Animaciones y efectos:
+  - AOS: entradas de secciones al hacer scroll.
+  - Jarallax: parallax en elementos con data-jarallax.
+  - txt-fx: divide texto en letras/palabras para animar.
+  - Image zoom: zoom en hover con origen según cursor.
+  - SmoothScroll: suaviza rueda/teclado en navegadores de escritorio compatibles.
+- Cantidad (+/-): controles para incrementar/decrementar #quantity en módulos de producto.
+
+4) ¿Cómo ejecutarlo?
+- Abrir "index.html" en un navegador.
+- Requiere Internet para cargar Bootstrap/Swiper desde CDN.
+
+5) Personalización rápida
+- Imágenes: reemplazar archivos en /images y actualizar rutas en index.html si cambia el nombre.
+- Colores y tipografías: variables en style.css (bloque body: --bs-* y --heading-*).
+- Textos: editar las secciones en index.html.
+- Sliders: ajustar slidesPerView/espaciado en js/script.min.js o adecuar el HTML según clases actuales.
+
+6) Observaciones
+- Hay cierres de etiquetas desordenados en "categories" y parte de "best-sellers"; conviene validar y corregir el HTML.
+- Menú y varios enlaces son placeholders (index.html o #).
+- El carrito es demostrativo y no hay backend.
+- Para uso offline, descargar recursos de CDN.
